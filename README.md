@@ -1,55 +1,53 @@
-# Hi, I'm Luis Jair Santa Cruz 👋
+# Hola, soy Luis Jair Santa Cruz 👋
 
-Computer Systems Engineering student (10th semester) at Universidad Privada del Norte, Lima, Peru.
-I work with **networking, Linux and process automation**, and I'm growing toward **cybersecurity**.
-
-🇪🇸 *Estudiante de Ingeniería de Sistemas Computacionales (UPN, Lima). Redes, Linux y automatización, con rumbo a la ciberseguridad.*
+Estudiante de Ingeniería de Sistemas Computacionales (10.º ciclo) en la Universidad Privada del Norte, Lima, Perú.
+Trabajo con **redes, Linux y automatización de procesos**, y me estoy orientando hacia la **ciberseguridad**.
 
 ---
 
-## 🔐 Featured projects
+## 🔐 Proyectos destacados
 
 ### [Linux Hardening Lab](https://github.com/Jait-123/linux-hardening-lab)
-Hardening an Ubuntu Server 24.04 host from its default install to a measured, verifiable baseline, using the CIS Benchmark as reference.
+Bastionado de un Ubuntu Server 24.04 desde su instalación por defecto hasta una línea base medida y verificable, con el CIS Benchmark como referencia.
 
-- **Lynis hardening index 59 → 80**, 0 warnings, 0 pending security patches.
-- `audit.sh`: a Bash script with **46 checks** against the system's *effective* state, not its config files.
-- **Ansible role** that applies the baseline, validated on a real VM: **46/46 compliant** and idempotent (`changed=0` on re-run). Linted in CI.
-- UFW drops packets silently: a full port scan went from **6 s to 107 s**.
-- Key lesson: *written configuration is not effective configuration* (5 of 14 findings).
+- **Índice de hardening de Lynis 59 → 80**, 0 advertencias y 0 parches de seguridad pendientes.
+- `audit.sh`: script en Bash con **46 controles** sobre el estado *efectivo* del sistema, no sobre sus archivos de configuración.
+- **Rol de Ansible** que aplica la línea base, validado en una VM real: **46/46 conforme** e idempotente (`changed=0` al repetirlo). Revisado con CI.
+- UFW descarta paquetes en silencio: un escaneo completo de puertos pasó de **6 s a 107 s**.
+- Lección clave: *la configuración escrita no es la configuración efectiva* (5 de 14 hallazgos).
 
 `Ubuntu Server` · `Ansible` · `UFW` · `fail2ban` · `auditd` · `AIDE` · `Lynis` · `nmap` · `Bash` · `GitHub Actions`
 
 ### [IOC Triage Bot](https://github.com/Jait-123/ioc-triage-bot)
-A Telegram bot for Tier 1 SOC triage: send an IP, domain, URL or hash and get a rule-based verdict with evidence from VirusTotal and AbuseIPDB.
+Bot de Telegram para el triaje de Nivel 1 en un SOC: recibe una IP, dominio, URL o hash y devuelve un veredicto basado en reglas, con evidencia de VirusTotal y AbuseIPDB.
 
-- Thresholds **calibrated with real API responses** to cut false positives on legitimate sites.
-- **69 offline tests** with pytest (APIs mocked, no quota spent), run in CI on Python 3.10–3.13.
-- Secure by design: user allowlist, defanged output, parameterised SQL, no exposed ports.
+- Umbrales **calibrados con respuestas reales de las APIs** para reducir falsos positivos en sitios legítimos.
+- **69 pruebas offline** con pytest (APIs simuladas, sin gastar cuota), ejecutadas en CI con Python 3.10–3.13.
+- Seguro por diseño: lista de usuarios permitidos, salida *defanged*, SQL parametrizado y ningún puerto expuesto.
 
 `Python` · `VirusTotal API` · `AbuseIPDB API` · `SQLite` · `Telegram` · `pytest` · `GitHub Actions`
 
 ---
 
-## 🧰 Skills
+## 🧰 Habilidades
 
-| Area | Tools |
+| Área | Herramientas |
 |---|---|
-| Networking | TCP/IP, VLAN, OSPF, ACL, NAT, Cisco Packet Tracer |
-| Systems | Linux administration and hardening, Bash, Ansible |
-| Programming & data | Python, SQL, Git/GitHub, pytest, GitHub Actions |
-| Automation & AI | n8n, chatbots, REST API integration |
-| Support | Technical support, hardware, technical documentation |
+| Redes | TCP/IP, VLAN, OSPF, ACL, NAT, Cisco Packet Tracer |
+| Sistemas | Administración y hardening de Linux, Bash, Ansible |
+| Programación y datos | Python, SQL, Git/GitHub, pytest, GitHub Actions |
+| Automatización e IA | n8n, chatbots, integración de APIs REST |
+| Soporte | Soporte técnico, hardware, documentación técnica |
 
-## 💼 Experience
+## 💼 Experiencia
 
-**IT Intern, Waposat S.A.C.** (Jan–Mar 2026, Lima): built n8n automation flows with WhatsApp reminders, tested an AI customer-service chatbot integrated with WhatsApp and Chatwoot, and documented the flows for HR.
+**Practicante de TI, Waposat S.A.C.** (ene–mar 2026, Lima): desarrollé flujos de automatización en n8n con recordatorios por WhatsApp, probé un chatbot de atención al cliente con IA integrado con WhatsApp y Chatwoot, y documenté los flujos para RR. HH.
 
-## 🎓 Courses and badges
+## 🎓 Cursos e insignias
 
 Cisco Networking Academy: CyberOps Associate, CCNA Enterprise Networking, Security, and Automation, Junior Cybersecurity Analyst Career Path, Network Technician Career Path. Red Hat RH104 Linux Fundamentals.
-→ [All badges on Credly](https://www.credly.com/users/jair-santa-cruz-saavedra)
+→ [Todas mis insignias en Credly](https://www.credly.com/users/jair-santa-cruz-saavedra)
 
-## 📫 Contact
+## 📫 Contacto
 
-[Email](mailto:jair200305@gmail.com) · [Credly](https://www.credly.com/users/jair-santa-cruz-saavedra)
+[Correo](mailto:jair200305@gmail.com) · [Credly](https://www.credly.com/users/jair-santa-cruz-saavedra)
