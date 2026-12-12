@@ -50,4 +50,4 @@ Cisco Networking Academy: CyberOps Associate, CCNA Enterprise Networking, Securi
 
 ## 📫 Contacto
 
-[Correo](mailto:jair200305@gmail.com) · [Credly](https://www.credly.com/users/jair-santa-cruz-saavedra)
+[Credly](https://www.credly.com/users/jair-santa-cruz-saavedra)
