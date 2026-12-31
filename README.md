@@ -5,7 +5,7 @@ Trabajo con **redes, Linux y automatización de procesos**, y me estoy orientand
 
 ---
 
-## 🔐 Proyectos destacados
+## 🔐 Proyectos de ciberseguridad
 
 ### [Linux Hardening Lab](https://github.com/Jait-123/linux-hardening-lab)
 Bastionado de un Ubuntu Server 24.04 desde su instalación por defecto hasta una línea base medida y verificable, con el CIS Benchmark como referencia.
@@ -27,6 +27,26 @@ Bot de Telegram para el triaje de Nivel 1 en un SOC: recibe una IP, dominio, URL
 
 `Python` · `VirusTotal API` · `AbuseIPDB API` · `SQLite` · `Telegram` · `pytest` · `GitHub Actions`
 
+## ⚙️ Automatización con n8n
+
+### [Clasificador de solicitudes de soporte con IA](https://github.com/Jait-123/n8n-clasificador-soporte-ia)
+Recibe solicitudes, las clasifica por tema y urgencia con Claude y avisa al equipo por Telegram. Si el modelo duda o falla, decide una persona.
+
+- Acceso con clave, y ocultamiento de correos y números largos antes de llamar al modelo.
+- Sin duplicados: diez envíos simultáneos de la misma solicitud crean un solo ticket y un solo aviso.
+- **12 pruebas de extremo a extremo** en CI, con Claude y Telegram simulados.
+
+`n8n` · `Claude API` · `PostgreSQL` · `Telegram` · `Docker` · `GitHub Actions`
+
+### [Alerta de demanda de pasajeros y buses](https://github.com/Jait-123/n8n-alerta-demanda-buses)
+Predice la demanda del día siguiente por ruta y hora, sugiere cuántos buses habilitar y pide la decisión de un operador si la flota no alcanza.
+
+- Validación temporal sin fuga de información: error (WAPE) de **10.3 %**, frente a 13.0 % de repetir la semana anterior, con **datos sintéticos**.
+- Convierte la incertidumbre de la predicción en una regla para dimensionar la flota.
+- **20 pruebas** en CI: 11 del cálculo y 9 de extremo a extremo.
+
+`n8n` · `Python` · `PostgreSQL` · `Telegram` · `Docker` · `GitHub Actions`
+
 ---
 
 ## 🧰 Habilidades
@@ -35,8 +55,8 @@ Bot de Telegram para el triaje de Nivel 1 en un SOC: recibe una IP, dominio, URL
 |---|---|
 | Redes | TCP/IP, VLAN, OSPF, ACL, NAT, Cisco Packet Tracer |
 | Sistemas | Administración y hardening de Linux, Bash, Ansible |
-| Programación y datos | Python, SQL, Git/GitHub, pytest, GitHub Actions |
-| Automatización e IA | n8n, chatbots, integración de APIs REST |
+| Programación y datos | Python, SQL (PostgreSQL), Git/GitHub, pytest, GitHub Actions |
+| Automatización e IA | n8n, chatbots, integración de APIs REST, Docker Compose |
 | Soporte | Soporte técnico, hardware, documentación técnica |
 
 ## 💼 Experiencia
