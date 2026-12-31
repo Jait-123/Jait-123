@@ -1,6 +1,6 @@
 # Hola, soy Luis Jair Santa Cruz 👋
 
-Estudiante de Ingeniería de Sistemas Computacionales (10.º ciclo) en la Universidad Privada del Norte, Lima, Perú.
+Estudiante de Ingeniería de Sistemas Computacionales.
 Trabajo con **redes, Linux y automatización de procesos**, y me estoy orientando hacia la **ciberseguridad**.
 
 ---
